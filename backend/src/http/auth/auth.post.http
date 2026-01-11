@@ -1,0 +1,14 @@
+POST http://localhost:14556/api/auth/signup
+Content-Type: application/json
+{
+  "name": "John Doe",
+  "email": "john@example.com",
+  "password": "123456"
+}
+
+POST http://localhost:14556/api/auth/login
+Content-Type: application/json
+{
+  "email": "john@example.com",
+  "password": "123456"
+}

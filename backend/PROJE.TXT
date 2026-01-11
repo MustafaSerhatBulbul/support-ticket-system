@@ -1,0 +1,33 @@
+GEREKSİNİMLER:
+
+Bundler olarak vite react kullanılacak.
+Typescript şart değil ama olursa daha iyi olur
+React Router kullanılması zorunlu
+CSS için CSS modules veya TailwindCSS kullanılacak. Hazır stillerin kullanılmaması lazım.
+State yönetimi veya sunucuya istek atmak için ekstra kütüphane kullanılmaması gerekmekte.
+Proje için githubda bir repo oluştur ve commitlerini anlaşılır ve temiz şekilde yaz. İngilizce olsun. Projeyi oradan çekip çalıştıracağım. 
+
+Proje, destek talebi sayfası gibi olacak. Kullanıcılar üye olabilecek ve giriş yaptıklarında destek talebi oluşturabilecekler, düzenleyebilecekler, ve silebilecekler. Kendi destek taleplerini sıralayıp, filtreleyebilecekler.
+
+Adminler ise herkesin destek kaydını görüntüleyebilecekler, sıralayabilecekler, filtreleyebilecekler ve talep durumunu değiştirebilecekler.
+
+Destek talebinin açıklaması ve gerekli diğer detaylar üstüne tıklandıktan sonra görünecek.
+
+Basit olsun diye talebi cevaplamayı eklemedim.
+
+Tasarım ve React kısmında en doğruya yakın yaklaşımların tercih edilmesi gerekmekte. 
+
+SUNUCU İÇİN:
+
+Verilen linkten repo yu klonla
+"npm install" ile proje gereksinimlerini kur
+"npm run seed" ile veri tabanını ilk veriler ile oluştur. İlk veriler bir de admin hesabı içeriyor. Şifre ve epostası kodların içinde veya README.md dosyasında yer almakta
+
+"npm run dev" ile lokalde çalıştır ve projeni geliştir.
+
+Sunucu kodlarını değiştirme, gerekirse ben değiştirebilirim.
+
+Proje bittiğinde, sunucuyu kendi bilgisayarımda yeni veriler ile çalıştırıp test edeceğim.
+
+Kolay gelsin.
+
