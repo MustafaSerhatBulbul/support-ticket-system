@@ -26,24 +26,36 @@ A React frontend application for managing support tickets, built with Vite, Type
 
 ## Setup
 
-1. Navigate to the frontend directory:
-```bash
-cd intern-frontend
-```
+1. Backend Setup (Server & Database)
+First, install the dependencies and seed the database to create the admin and user accounts.
 
-2. Install dependencies:
-```bash
+# Navigate to the backend folder
+cd backend
+
+# Install dependencies
 npm install
-```
 
-3. Make sure the backend server is running on `http://localhost:14556`
+# CRITICAL STEP: Seed the database with test users
+npx ts-node src/scripts/seed.ts
 
-4. Start development server:
-```bash
+# Start the backend server
 npm run dev
-```
 
-The frontend will run on `http://localhost:5173` by default.
+The backend server will run on http://localhost:14556
+
+2. Frontend Setup (User Interface)
+Open a new terminal and set up the React frontend.
+
+# Navigate to the frontend folder
+cd frontend
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+
+The frontend will run on http://localhost:5173
 
 ## Default Credentials
 
